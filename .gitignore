@@ -1,0 +1,30 @@
+# Foundry
+cache/
+out/
+broadcast/
+coverage-run/
+docs/
+dist/
+dependencies/
+
+# JS
+node_modules/
+.openzeppelin/
+.git-tools/
+
+#Hardhat files
+cache_hardhat/
+artifacts/
+
+#Hardhat plugin files
+typechain-*/
+
+.DS_Store
+._*
+
+.bash_history
+.env
+secrets.json
+
+# VS Code
+.vscode-upload.json
